@@ -1,6 +1,6 @@
 # XDUthesis-Private
 
-这里是西安电子科技大学实验报告 `LaTeX` 模板，由于电院的老师没有对实验报告的模板格式做任何要求，于是就对 `XDUthesis` 模板做了些许修改。**如果老师有明确要求，请勿使用此模板。**
+这里是西安电子科技大学实验报告 `LaTeX` 简易模板，不一定符合所有院系所有科目。**如果老师有明确要求，请勿使用此模板。**
 
 图片logo来自这里：[https://xcb.xidian.edu.cn/info/1008/1094.htm](https://xcb.xidian.edu.cn/info/1008/1094.htm)
 
@@ -15,7 +15,7 @@
 ## 文档目录与编译方式
 
 本模板在 `Windows` 环境完美运行，使用引擎 `TexLive 2020` 、编辑器 `TeXstudio` ，编译方式为 `xelatex` 配 `bibtex`，编码方式为 `UTF-8`。
- 
+
 ```bash
 XDUthesis-private
 ├─ chapter                                  # 各个章节
